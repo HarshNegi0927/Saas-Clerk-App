@@ -5,7 +5,7 @@ import { History, RefreshCw, Download, Clock, ImageIcon, Video, ArrowRight, Aler
 import Link from "next/link"
 
 interface HistoryItem {
-  id: string
+  id: string 
   publicId: string
   originalUrl: string
   transformedUrl: string
